@@ -118,8 +118,12 @@ services:
     ports:
       - "8089:8089"
 
+  jupyter:
+    image: jupyter/pyspark-notebook
+    ports:
+      - "8888:8888"
+
 volumes:
   hadoop_namenode:
   hadoop_datanode:
   hadoop_historyserver:
-
